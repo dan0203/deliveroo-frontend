@@ -1,0 +1,140 @@
+/* GLOBAL */
+html {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+header {
+    margin-bottom: 30px;
+}
+
+.top-bar {
+    padding: 10px 0;
+    border-bottom: 2px solid #eee;
+
+    .logo img {
+        width: 155px;
+    }
+}
+
+.bottom-bar {
+    .container {
+        padding: 30px 0;
+
+        display: flex;
+    }
+
+    .left {
+        padding-right: 15px;
+        flex: 4;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+
+    .title {
+        font-size: 32px;
+        font-weight: bold;
+    }
+
+    .description {
+        font-size: 19px;
+        line-height: 1.5;
+        color: #888;
+    }
+
+    .right {
+        padding-left: 15px;
+        flex: 1;
+
+        img {
+            width: 350px;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+    }
+}
+
+/* MAIN */
+main {
+    .container {
+        display: flex;
+    }
+
+    .left {
+        flex: 4;
+
+        display: flex;
+        flex-direction: column;
+    }
+
+    section {
+        margin-bottom: 30px;
+    }
+
+    .section-title {
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+
+    .meals {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .meal {
+        padding: 10px;
+        /* flex: 0 0 50%; */
+
+        display: flex;
+
+        .info {
+            flex: 1;
+
+            .meal-title {
+                font-size: 18px;
+                font-weight: 400;
+                margin-bottom: 10px;
+                line-height: 1.2;
+            }
+
+            .meal-description {
+                font-size: 14px;
+                color: #888;
+                margin-bottom: 20px;
+                line-height: 1.4;
+                text-align: justify;
+            }
+        }
+
+        .right-picture {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            .picture {
+                width: 130px;
+                height: 130px;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    border-radius: 5px;
+                }
+            }
+        }
+    }
+
+    .right {
+        flex: 1;
+    }
+}
